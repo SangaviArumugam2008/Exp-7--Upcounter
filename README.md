@@ -160,7 +160,8 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 
-![Uploading Screenshot (44).png…]()
+<img width="1920" height="1080" alt="Screenshot (44)" src="https://github.com/user-attachments/assets/b3be163a-45d2-4fb7-8b3b-9039515b04e9" />
+
 
 
 ## Viva-Voce Questions
